@@ -1,0 +1,13 @@
+a.out
+*.gc*
+*.a
+*.log
+*.o
+unit_tests
+*.swp
+*.json
+my_radar
+test.txt
+example_files
+*.zip
+*.rdr
